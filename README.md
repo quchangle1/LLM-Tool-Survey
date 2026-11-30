@@ -614,6 +614,8 @@ If you find our work helps your research, please kindly cite our paper:
     
     **Can Tool-augmented Large Language Models be Aware of Incomplete Conditions?**, Preprint 2024. [[Paper]](https://arxiv.org/abs/2406.12307)
     
+    **Over-Searching in Search-Augmented Large Language Models**, EACL 2026. [[Paper]](https://aclanthology.org/2026.eacl-long.361/)
+    
   - Pass Rate & Win Rate
     
     **ToolLLM: Facilitating Large Language Models to Master 16000+ Real-world APIs**, ICLR 2024. [[Paper]](https://arxiv.org/abs/2307.16789)
